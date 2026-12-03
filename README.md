@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Agi 👋
 
-<!--
-**agideev/agideev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack Developer from Mozambique 🇲🇿**
 
-Here are some ideas to get you started:
+I build modern web applications and software solutions, working across frontend and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+<img src="https://skillicons.dev/icons?i=python,nodejs,vue,js,html,css,tailwind,git,github" />
+
+### Featured Projects
+
+- **Personal Finance** — Personal finance management application.
+- **Auth System** — Full-stack authentication and user management.
+- **Chatbot AI** — AI-powered conversational application.
+- **Zero AI** — Interactive AI chat application.
+
+### Currently Working On
+
+Building software projects and exploring new technologies.
+
+---
+
+*Always learning, building and improving.*
