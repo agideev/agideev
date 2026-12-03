@@ -1,24 +1,9 @@
-# Hi, I'm Agi 👋
+# Agi Dev
 
-**Full-stack Developer from Mozambique 🇲🇿**
+**Full-stack Developer · Mozambique 🇲🇿**
 
-I build modern web applications and software solutions, working across frontend and backend development.
+Building web applications with Python, Node.js and Vue.js.
 
-### Technologies & Tools
-
-<img src="https://skillicons.dev/icons?i=python,nodejs,vue,js,html,css,tailwind,git,github" />
-
-### Featured Projects
-
-- **Personal Finance** — Personal finance management application.
-- **Auth System** — Full-stack authentication and user management.
-- **Chatbot AI** — AI-powered conversational application.
-- **Zero AI** — Interactive AI chat application.
-
-### Currently Working On
-
-Building software projects and exploring new technologies.
-
----
-
-*Always learning, building and improving.*
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,nodejs,vue,js,html,css,tailwind,docker,git" alt="Technologies" />
+</p>
